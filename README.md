@@ -23,7 +23,7 @@ The dataset used is "student_feedback.csv", which contains student responses on 
 
 ## 📊 Visualizations
 The following are the visuals used in the report:
-- Linelot
+- Lineplot
 - Scatterplot
 - Barplot
 - Pie chat
