@@ -26,8 +26,8 @@ The following are the visuals used in the report:
 - Lineplot
 - Scatterplot
 - Barplot
-- Pie chat
-- Donut chat
+- Pie chart
+- Donut chart
 
 ---
 
